@@ -1,0 +1,26 @@
+[
+  {
+    "firstName": "Mayur",
+    "lastName": "Ingle",
+    "address": "MG Road",
+    "city": "Pune",
+    "state": "MH",
+    "zip": "411001",
+    "phone": "9999999999",
+    "ssn": "123456789",
+    "username": "user",
+    "password": "pass123"
+  },
+  {
+    "firstName": "Rahul",
+    "lastName": "Sharma",
+    "address": "Link Road",
+    "city": "Mumbai",
+    "state": "MH",
+    "zip": "400001",
+    "phone": "8888888888",
+    "ssn": "987654321",
+    "username": "user",
+    "password": "pass456"
+  }
+]
